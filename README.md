@@ -70,8 +70,7 @@ Install the following before running the project:
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/shoryadevraj/sastakhoj-live.git
-cd sastakhoj-live
+git clone https://github.com/codersahil07/sastakhoj.git
 ```
 
 ### 2. Configure the Backend
